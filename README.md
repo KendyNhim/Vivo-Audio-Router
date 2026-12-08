@@ -1,9 +1,9 @@
 Audio Switch
 A lightweight Android app that toggles audio output with a volume chord.
 📖 Overview
-Audio Switch lets you switch audio output between the phone’s built‑in speaker and a paired Bluetooth headset using a simple Volume Up + Volume Down chord gesture. The app runs an accessibility service that filters hardware key events, routes the audio via the privileged MODIFY_AUDIO_ROUTING call, and displays a dark pill‑shaped overlay (styled after OriginOS’s floating toast) to show the new output instantly.
+lets you switch audio output between the phone’s built‑in speaker and a paired Bluetooth speaker or headset. The app runs an accessibility service that filters hardware key events, routes the audio via the privileged MODIFY_AUDIO_ROUTING call, and displays a dark pill‑shaped overlay (styled after OriginOS’s floating toast) to show the new output instantly.
 Key Features
-- Volume chord gesture – press Volume Up and Volume Down together (300 ms window, 600 ms debounce).
+- Volume button – press Volume Up and Volume Down together (300 ms window, 600 ms debounce).
 - Dark pill overlay – shows an icon, title and subtitle for 2 seconds (e.g., “Phone speaker / Headset audio separated”).
 - No notification permission – the pill is an accessibility overlay, not a notification.
 - Media‑only routing – only strategy 0 (media) is pinned, so calls, ringtone and alarms stay on the headset.
